@@ -1,0 +1,93 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#111111">
+  <title>Délices Royal | WENDK SMART FORM</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="brand">👑 DÉLICES ROYAL</div>
+  <p>RESTAURANT • FAST-FOOD</p>
+  <span>Propulsé par WENDK SMART FORM</span>
+</header>
+
+<main class="container">
+
+  <section id="client">
+    <h2>🍔 Passez votre commande</h2>
+    <p class="muted">Choisissez vos plats et commandez facilement.</p>
+
+    <div id="menu" class="menu"></div>
+
+    <div class="total">
+      Total de votre commande :
+      <strong id="total">0 FCFA</strong>
+    </div>
+
+    <form id="orderForm">
+      <h3>Vos informations</h3>
+
+      <label>Nom complet</label>
+      <input id="customer" required placeholder="Votre nom">
+
+      <label>Numéro WhatsApp</label>
+      <input id="phone" required type="tel" placeholder="70 00 00 00">
+
+      <label>Quartier / Adresse</label>
+      <input id="address" required placeholder="Votre adresse">
+
+      <label>Mode de commande</label>
+      <select id="mode">
+        <option>Livraison</option>
+        <option>Retrait sur place</option>
+      </select>
+
+      <label>Instructions supplémentaires</label>
+      <textarea id="notes" placeholder="Précisions sur votre commande"></textarea>
+
+      <button type="submit" class="primary">
+        Commander sur WhatsApp
+      </button>
+    </form>
+
+    <div class="qr-section">
+      <h3>📲 Scannez pour commander</h3>
+      <div id="qrcode"></div>
+      <p class="muted">Accédez directement à notre formulaire.</p>
+    </div>
+  </section>
+
+  <section class="admin">
+    <h2>🔐 Administration</h2>
+    <input id="password" type="password" placeholder="Code administrateur">
+    <button id="login" class="secondary">Accéder au tableau de bord</button>
+
+    <div id="dashboard" hidden>
+      <h3>Tableau de bord</h3>
+      <div class="stats">
+        <div>Commandes<strong id="count">0</strong></div>
+        <div>Montant<strong id="sales">0 F</strong></div>
+      </div>
+      <div id="orders"></div>
+      <button id="logout" class="secondary">Déconnexion</button>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <strong>WENDK CONNECT</strong>
+  <p>Innovation • Digital • Performance</p>
+  <a href="https://wa.me/22607309472">WhatsApp : +226 07309472</a>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script src="script.js"></script>
+</body>
+  </html>
+  
