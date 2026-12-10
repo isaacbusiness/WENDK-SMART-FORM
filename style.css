@@ -1,0 +1,195 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+  color: #222;
+}
+
+.header {
+  background: #111;
+  color: white;
+  text-align: center;
+  padding: 30px 15px;
+  border-bottom: 4px solid #d5a900;
+}
+
+.brand {
+  font-size: 27px;
+  font-weight: bold;
+  color: #f4c542;
+}
+
+.header span {
+  color: #f4c542;
+  font-size: 12px;
+}
+
+.container {
+  max-width: 850px;
+  margin: 20px auto;
+  padding: 15px;
+}
+
+h2 {
+  color: #171717;
+}
+
+.muted {
+  color: #777;
+  font-size: 14px;
+}
+
+.menu {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  margin: 20px 0;
+}
+
+.food {
+  background: white;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px #0001;
+}
+
+.food h3 {
+  margin: 5px 0;
+}
+
+.food strong {
+  color: #b38600;
+}
+
+.food input {
+  width: 65px;
+}
+
+.total {
+  background: #171717;
+  color: white;
+  padding: 20px;
+  border-radius: 10px;
+  margin: 15px 0;
+}
+
+.total strong {
+  display: block;
+  color: #f4c542;
+  font-size: 24px;
+  margin-top: 8px;
+}
+
+form, .admin, .qr-section {
+  background: white;
+  padding: 20px;
+  margin-top: 20px;
+  border-radius: 12px;
+}
+
+label {
+  display: block;
+  margin-top: 15px;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 13px;
+  margin-top: 7px;
+  border: 1px solid #ddd;
+  border-radius: 7px;
+  font-size: 15px;
+}
+
+textarea {
+  min-height: 80px;
+}
+
+button {
+  border: 0;
+  padding: 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.primary {
+  width: 100%;
+  margin-top: 20px;
+  background: #e9b500;
+  color: #111;
+  font-size: 16px;
+}
+
+.secondary {
+  background: #171717;
+  color: white;
+  margin-top: 10px;
+  width: 100%;
+}
+
+.qr-section {
+  text-align: center;
+}
+
+#qrcode {
+  display: inline-block;
+  padding: 12px;
+  background: white;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin: 15px 0;
+}
+
+.stats div, .order {
+  background: #f4f4f4;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.stats strong {
+  display: block;
+  font-size: 22px;
+  color: #b38600;
+}
+
+.order button {
+  background: #222;
+  color: white;
+  margin: 5px 3px;
+  font-size: 12px;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  background: #111;
+  color: white;
+  margin-top: 30px;
+}
+
+footer strong {
+  color: #f4c542;
+}
+
+footer a {
+  color: #f4c542;
+}
+
+@media(max-width: 500px) {
+  .menu {
+    grid-template-columns: 1fr;
+  }
+  }
